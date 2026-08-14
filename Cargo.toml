@@ -29,6 +29,7 @@ async-compat.workspace = true
 smol.workspace = true
 smol-macros.workspace = true
 macro_rules_attribute.workspace = true
+self-replace = "1.5"
 
 
 [workspace]
